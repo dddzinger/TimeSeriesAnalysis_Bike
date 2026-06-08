@@ -1,0 +1,7 @@
+config,MAE_day,num_leaves,learning_rate,n_estimators,family,input_size,max_steps
+LGBM_deep,38.391,127.0,0.03,400.0,ML,,
+LGBM_medium,39.286,63.0,0.05,300.0,ML,,
+LGBM_shallow,40.673,31.0,0.1,200.0,ML,,
+NHITS_long,40.004,,,,DL,336.0,100.0
+NHITS_base,46.034,,,,DL,168.0,100.0
+NHITS_short,65.095,,,,DL,168.0,50.0

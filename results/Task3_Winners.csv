@@ -1,0 +1,4 @@
+category,winner,MAE_test,rank_test,rank_cv,stable
+ML,XGB,37.572,1,2,True
+DL,NBEATSx,41.52,2,1,True
+Overall (ML/DL),XGB,37.572,1,2,True
