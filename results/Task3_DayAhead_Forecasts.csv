@@ -1,0 +1,4 @@
+block,model,MAE_test,rank_test,MAE_cv,rank_cv,rank_diff,stable
+DL,NHITS,40.004,1,65.429,3,2,False
+DL,NBEATSx,41.52,2,56.049,1,1,True
+DL,TFT,56.656,3,62.61,2,1,True
